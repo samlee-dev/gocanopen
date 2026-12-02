@@ -1,10 +1,11 @@
 # CAN driver
 
 In order to be able to connect to the CAN network, a specific driver is needed.
-Currently, this library comes with 3 supported devices :
+Currently, this library comes with 4 supported devices :
 
 - socketcan (including vcan)
 - kvaser
+- cansub ([CSS Electronics CANsub](https://www.csselectronics.com/products/can-fd-usb-interface-ethernet-cansub-2), channel `<address>[@<channel>]`, e.g. `192.168.1.10@1`)
 - virtualcan [here](https://github.com/windelbouwman/virtualcan)
 
 > Note : In order to use kvaser, kvaser canlib should be downloaded & installed.

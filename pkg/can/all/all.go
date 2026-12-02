@@ -1,6 +1,7 @@
 package all
 
 import (
+	_ "github.com/samsamfire/gocanopen/v2/pkg/can/cansub"
 	_ "github.com/samsamfire/gocanopen/v2/pkg/can/kvaser"
 	_ "github.com/samsamfire/gocanopen/v2/pkg/can/socketcanring"
 	_ "github.com/samsamfire/gocanopen/v2/pkg/can/socketcanv2"

@@ -45,6 +45,7 @@
 | **SocketCAN** | Standard Linux CAN interface. Native Go support. |
 | **VirtualCAN** | TCP/IP based virtual bus, great for testing/CI. |
 | **Kvaser** | Uses Kvaser canlib drivers (necessary for windows support) |
+| **CANsub** | CSS Electronics CANsub over USB or Ethernet, no driver needed |
 
 *Want to add your own? Implement the simple `Bus` interface!*
 
