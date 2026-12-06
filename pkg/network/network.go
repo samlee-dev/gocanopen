@@ -60,7 +60,9 @@ type ObjectDictionaryInformation struct {
 func NewBus(canInterfaceName string, channel string, bitrate int) (canopen.Bus, error) {
 	createInterface, ok := can.AvailableInterfaces[canInterfaceName]
 	if !ok {
-		if slices.Contains(can.ImplementedInterfaces, canInterfaceName) {
+		if canInterfaceName == "cansub" {
+			return nil, errors.New("not enabled : cansub, build with -tags cansub or import github.com/samsamfire/gocanopen/v2/pkg/can/cansub")
+		} else if slices.Contains(can.ImplementedInterfaces, canInterfaceName) {
 			return nil, fmt.Errorf("not enabled : %v, check build flags for project", canInterfaceName)
 		} else {
 			return nil, fmt.Errorf("not supported : %v", canInterfaceName)

@@ -19,7 +19,9 @@ jobs:
         run: go get .
 
       - name: Verify compilation on Linux
-        run: GOOS=linux GOARCH=amd64 go build -v ./...
+        run: |
+          GOOS=linux GOARCH=amd64 go build -v ./...
+          GOOS=linux GOARCH=amd64 go build -v -tags cansub ./...
 
       - name: Verify compilation on macOS (Intel & Apple Silicon)
         run: |
