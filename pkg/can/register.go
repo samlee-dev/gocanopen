@@ -10,6 +10,7 @@ var ImplementedInterfaces = []string{
 	"socketcanv2",
 	"virtualcan",
 	"kvaser",
+	"cansub",
 }
 
 // Register a new CAN bus interface type

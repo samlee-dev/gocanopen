@@ -3,6 +3,7 @@ module github.com/samsamfire/gocanopen/v2
 go 1.22
 
 require (
+	github.com/gorilla/websocket v1.5.3
 	github.com/stretchr/testify v1.9.0
 	golang.org/x/sys v0.21.0
 )
